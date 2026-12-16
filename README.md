@@ -33,15 +33,15 @@ Most portfolios are a list of links. I wanted one that **shows** how I build: re
 
 ## Highlights
 
-| | |
-|---|---|
-| **Interactive 3D world** | A procedurally modelled robot walks across a shader-driven neon grid floor to the section you choose. Seven hologram stations act as 3D navigation. |
-| **One navigation model, two inputs** | Click a 3D panel *or* use the glass navbar. Both drive the same state machine: route change → robot travels → pop-up opens on arrival. |
-| **Deep-linkable** | Every section has a real URL (`/projects`, `/projects/my-slug`, `/contact`), so links can be shared and the back button works. |
-| **Synthesized sound design** | Ambient hum, hover ticks, whoosh, arrival chime and UI sounds are generated with the Web Audio API. Zero audio files shipped. Opt in or out on entry. |
-| **Content managed without code** | A full admin dashboard (projects, profile, skills, experience, socials, messages, moderation, analytics). Update the site without touching the repository. |
-| **Secure by design** | Row Level Security on every table, insert-only public forms with database-level validation and rate limiting, and no secrets in the frontend. |
-| **Accessible & resilient** | Keyboard-reachable navigation, visible focus, `prefers-reduced-motion` support, and a graceful fallback when WebGL is unavailable or crashes. |
+|                                      |                                                                                                                                                            |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Interactive 3D world**             | A procedurally modelled robot walks across a shader-driven neon grid floor to the section you choose. Seven hologram stations act as 3D navigation.        |
+| **One navigation model, two inputs** | Click a 3D panel _or_ use the glass navbar. Both drive the same state machine: route change → robot travels → pop-up opens on arrival.                     |
+| **Deep-linkable**                    | Every section has a real URL (`/projects`, `/projects/my-slug`, `/contact`), so links can be shared and the back button works.                             |
+| **Synthesized sound design**         | Ambient hum, hover ticks, whoosh, arrival chime and UI sounds are generated with the Web Audio API. Zero audio files shipped. Opt in or out on entry.      |
+| **Content managed without code**     | A full admin dashboard (projects, profile, skills, experience, socials, messages, moderation, analytics). Update the site without touching the repository. |
+| **Secure by design**                 | Row Level Security on every table, insert-only public forms with database-level validation and rate limiting, and no secrets in the frontend.              |
+| **Accessible & resilient**           | Keyboard-reachable navigation, visible focus, `prefers-reduced-motion` support, and a graceful fallback when WebGL is unavailable or crashes.              |
 
 ---
 
@@ -50,7 +50,7 @@ Most portfolios are a list of links. I wanted one that **shows** how I build: re
 1. **Enter the world**, then click **Project** on the navbar. The robot turns, travels and stops on its docking pad before the pop-up opens.
 2. Open a project and **copy the URL**. Paste it in a new tab: it deep-links straight back.
 3. Toggle sound with the speaker button in the navbar.
-4. Enable *Reduce motion* in your OS settings and reload. Navigation becomes instant and the world stops animating.
+4. Enable _Reduce motion_ in your OS settings and reload. Navigation becomes instant and the world stops animating.
 5. Visit `/admin` to see the content-management side (log in with your own account, see [setup](#getting-started)).
 
 ---
@@ -108,7 +108,7 @@ Security is enforced in the **database**, not just the UI.
 - **Insert-only public forms.** Anonymous users can insert messages and comments but cannot read them back. Policies force `status = 'new' | 'pending'`, so nobody can self-approve a comment.
 - **Validation at the data layer.** `CHECK` constraints on lengths, an email regex and slug format; frontend validation is only a convenience.
 - **Database rate limiting.** A `BEFORE INSERT` trigger caps submissions per hour (globally, and per email for messages). A honeypot field catches naive bots.
-- **Admin authorization.** `is_admin()` is a `SECURITY DEFINER` function checked by every write policy. The `admins` table has RLS enabled with *no* policies, so it is unreachable through the API.
+- **Admin authorization.** `is_admin()` is a `SECURITY DEFINER` function checked by every write policy. The `admins` table has RLS enabled with _no_ policies, so it is unreachable through the API.
 - **No secrets in the client.** Only the Supabase anon key is used; the service-role key is never referenced.
 - **Storage policies.** Public read, admin-only write on the media bucket.
 
@@ -128,14 +128,14 @@ Security is enforced in the **database**, not just the UI.
 
 ## Tech stack
 
-| Layer | Tools |
-|---|---|
-| Frontend | React 18, TypeScript (strict), Vite, React Router |
-| 3D | Three.js, React Three Fiber, drei, custom GLSL |
-| Audio | Web Audio API (synthesized) |
-| Backend | Supabase: PostgreSQL, Auth, Storage, Row Level Security |
-| Hosting | Cloudflare Pages + Supabase |
-| Tooling | Git, GitHub, VS Code, Figma, Blender |
+| Layer    | Tools                                                   |
+| -------- | ------------------------------------------------------- |
+| Frontend | React 18, TypeScript (strict), Vite, React Router       |
+| 3D       | Three.js, React Three Fiber, drei, custom GLSL          |
+| Audio    | Web Audio API (synthesized)                             |
+| Backend  | Supabase: PostgreSQL, Auth, Storage, Row Level Security |
+| Hosting  | Cloudflare Pages + Supabase                             |
+| Tooling  | Git, GitHub, VS Code, Figma, Blender                    |
 
 ---
 
@@ -167,7 +167,7 @@ scripts/generate-sitemap.mjs
 **Prerequisites:** Node 20+, a free [Supabase](https://supabase.com) project.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/nexus-portfolio.git
+git clone https://github.com/ahmadhusin2340304028-sys/nexus-portofolio.git
 cd nexus-portfolio
 npm install
 cp .env.example .env.local      # add your Supabase URL + anon key
@@ -177,7 +177,7 @@ npm run dev                     # http://localhost:5173
 ### Database
 
 1. In the Supabase SQL Editor, run `supabase/schema.sql`, then `supabase/seed.sql`.
-2. **Authentication → Users → Add user** with your email *and password* (this is your admin login).
+2. **Authentication → Users → Add user** with your email _and password_ (this is your admin login).
 3. Make that account an admin:
    ```sql
    insert into public.admins (user_id)
@@ -220,11 +220,11 @@ Cloudflare Pages: build command `npm run build`, output `dist`, and set `VITE_SU
 
 ## About the author
 
-**YOUR NAME**: Frontend / Full-Stack Developer based in YOUR CITY.
+**Ahmad Husin**: Full-Stack Developer based in YOUR CITY.
 
-[Portfolio](https://YOUR-DOMAIN.pages.dev) · [LinkedIn](https://linkedin.com/in/YOUR-USERNAME) · [GitHub](https://github.com/YOUR-USERNAME) · [you@example.com](mailto:you@example.com)
+[Portfolio](https://YOUR-DOMAIN.pages.dev) · [LinkedIn](https://linkedin.com/in/YOUR-USERNAME) · [GitHub](https://github.com/YOUR-USERNAME) · [Email](mailto:ahmadhusin.2340304028@gmail.com)
 
-*Open to opportunities. If you are hiring, I would love to talk.*
+_Open to opportunities. If you are hiring, I would love to talk._
 
 ---
 
@@ -233,5 +233,3 @@ Cloudflare Pages: build command `npm run build`, output `dist`, and set `VITE_SU
 Licensed under the [MIT License](LICENSE) · Built with care, curiosity and a lot of coffee.
 
 </div>
-#   n e x u s - p o r t o f o l i o  
- 
