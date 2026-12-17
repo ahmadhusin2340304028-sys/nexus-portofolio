@@ -220,7 +220,7 @@ Cloudflare Pages: build command `npm run build`, output `dist`, and set `VITE_SU
 
 ## About the author
 
-**Ahmad Husin**: Full-Stack Developer based in YOUR CITY.
+**Ahmad Husin**: Full-Stack | Mobile Developer based in Tarakan, Indonesia.
 
 [Portfolio](https://YOUR-DOMAIN.pages.dev) · [LinkedIn](https://linkedin.com/in/YOUR-USERNAME) · [GitHub](https://github.com/YOUR-USERNAME) · [Email](mailto:ahmadhusin.2340304028@gmail.com)
 
